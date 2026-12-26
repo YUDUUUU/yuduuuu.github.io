@@ -1,0 +1,1 @@
+import{n}from"./preferences.CLh6AvE6.js";var t=document.querySelectorAll(`[data-mode]`);function e(n){document.documentElement.dataset.layout=n;for(let e of t)e.setAttribute(`aria-pressed`,String(e.dataset.mode===n))}e(document.documentElement.dataset.layout||`list`);for(let r of t)r.addEventListener(`click`,()=>{e(r.dataset.mode),n.set(`layout`,r.dataset.mode)});

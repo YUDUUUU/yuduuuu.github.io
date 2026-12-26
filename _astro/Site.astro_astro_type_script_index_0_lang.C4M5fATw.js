@@ -1,0 +1,1 @@
+import{t}from"./preferences.CLh6AvE6.js";for(let e of document.querySelectorAll(`[data-share]`))e.addEventListener(`click`,async()=>{let n=new URL(e.dataset.share,window.location.href).href;try{await navigator.clipboard.writeText(n),t(`链接已复制`)}catch{window.prompt(`复制链接`,n)}});
